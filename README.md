@@ -105,6 +105,6 @@ I enjoy working on systems where **performance, uptime, and reliability actually
 
 ## **Let’s Connect**
 
-* GitHub: [(your link)](https://github.com/Shinjo-codes/)
-* LinkedIn: [(your link)](https://www.linkedin.com/in/shina-ojo-2b780ab9/)
-* Medium/Hashnode: [(your articles)](https://medium.com/@ojoshinajohnson) 
+* GitHub: [(Shinjo codes)](https://github.com/Shinjo-codes/)
+* LinkedIn: [Shina Ojo](https://www.linkedin.com/in/shina-ojo-2b780ab9/)
+* Medium: [(Shina Ojo)](https://medium.com/@ojoshinajohnson)
